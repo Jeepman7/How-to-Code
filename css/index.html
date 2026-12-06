@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn CSS | How to Code</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #0b0b0e;
+            color: #f5f5f5;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 8%;
+            border-bottom: 1px solid #25252d;
+        }
+
+        header a {
+            color: #60a5fa;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 45px 25px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 15px;
+            color: #60a5fa;
+        }
+
+        p {
+            color: #b5b5c0;
+        }
+
+        .intro {
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .lesson {
+            background: #15151c;
+            border: 1px solid #292934;
+            border-radius: 10px;
+            padding: 22px;
+            margin: 25px 0;
+        }
+
+        pre {
+            background: #08080b;
+            border: 1px solid #292934;
+            border-radius: 8px;
+            padding: 18px;
+            overflow-x: auto;
+            color: #93c5fd;
+            font-size: 14px;
+        }
+
+        code {
+            font-family: Consolas, monospace;
+        }
+
+        .note {
+            background: #111c30;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            margin: 20px 0;
+            color: #cbd5e1;
+        }
+
+        .example {
+            background: #08080b;
+            border: 1px solid #292934;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+
+        .example h3 {
+            color: #60a5fa;
+            margin-top: 0;
+        }
+
+        .example-button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .example-button:hover {
+            background: #1d4ed8;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 12px 22px;
+            background: #2563eb;
+            color: white;
+            border-radius: 7px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .back-button:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #666;
+            border-top: 1px solid #25252d;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 34px;
+            }
+
+            .container {
+                padding: 30px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="../">How to Code</a>
+</header>
+
+<div class="container">
+
+    <h1>Learn CSS</h1>
+
+    <p class="intro">
+        Welcome to CSS! Learn how to style websites,
+        change colors, customize fonts, create layouts,
+        and make your websites look professional.
+    </p>
+
+    <div class="lesson">
+        <h2>1. What is CSS?</h2>
+
+        <p>
+            CSS stands for Cascading Style Sheets.
+            It is used to control how HTML elements look
+            on a website.
+        </p>
+
+        <p>
+            With CSS, you can change colors, fonts,
+            spacing, backgrounds, borders, and much more.
+        </p>
+
+        <div class="note">
+            HTML creates the structure of a website.
+            CSS controls its appearance.
+        </div>
+    </div>
+
+    <div class="lesson">
+        <h2>2. Your First CSS Code</h2>
+
+        <p>
+            CSS uses selectors to choose which HTML elements
+            you want to style.
+        </p>
+
+        <pre><code>h1 {
+    color: blue;
+    font-size: 36px;
+}</code></pre>
+
+        <p>
+            This changes all h1 headings to blue
+            and makes their text 36 pixels tall.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>3. Changing Colors</h2>
+
+        <p>
+            You can change text colors and background
+            colors using CSS.
+        </p>
+
+        <pre><code>body {
+    background-color: black;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: gray;
+}</code></pre>
+
+        <p>
+            You can use color names, HEX codes,
+            RGB values, and other CSS color formats.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>4. Changing Fonts</h2>
+
+        <p>
+            CSS lets you customize the font, size,
+            and thickness of your text.
+        </p>
+
+        <pre><code>h1 {
+    font-family: Arial, sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}</code></pre>
+    </div>
+
+    <div class="lesson">
+        <h2>5. Margins and Padding</h2>
+
+        <p>
+            Margins and padding control spacing
+            around HTML elements.
+        </p>
+
+        <pre><code>.box {
+    margin: 20px;
+    padding: 15px;
+    background-color: #222;
+}</code></pre>
+
+        <p>
+            Margin creates space outside an element.
+            Padding creates space inside an element.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>6. Borders and Rounded Corners</h2>
+
+        <p>
+            You can add borders and rounded corners
+            to make elements look better.
+        </p>
+
+        <pre><code>.card {
+    border: 1px solid #444;
+    border-radius: 10px;
+    padding: 20px;
+}</code></pre>
+
+        <div class="example">
+            <h3>Example Card</h3>
+            <p>This is an example of a styled card.</p>
+        </div>
+    </div>
+
+    <div class="lesson">
+        <h2>7. Styling Buttons</h2>
+
+        <p>
+            CSS can make buttons look much more professional.
+        </p>
+
+        <pre><code>.my-button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.my-button:hover {
+    background-color: #1d4ed8;
+}</code></pre>
+
+        <div class="example">
+            <h3>Try This Button</h3>
+            <button class="example-button">Click Me</button>
+        </div>
+    </div>
+
+    <div class="lesson">
+        <h2>8. CSS Classes</h2>
+
+        <p>
+            Classes let you apply the same styling
+            to multiple HTML elements.
+        </p>
+
+        <pre><code>/* HTML */
+&lt;h1 class="title"&gt;Hello!&lt;/h1&gt;
+&lt;p class="title"&gt;Welcome!&lt;/p&gt;
+
+/* CSS */
+.title {
+    color: #60a5fa;
+    font-weight: bold;
+}</code></pre>
+
+        <div class="note">
+            Remember to put a period (.) before a class
+            name in CSS.
+        </div>
+    </div>
+
+    <div class="lesson">
+        <h2>9. Flexbox</h2>
+
+        <p>
+            Flexbox makes it easier to arrange elements
+            in rows or columns.
+        </p>
+
+        <pre><code>.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}</code></pre>
+
+        <p>
+            Flexbox is commonly used for navigation bars,
+            button groups, and website layouts.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>10. Your First CSS Challenge</h2>
+
+        <p>
+            Now it's time to practice what you've learned!
+        </p>
+
+        <p>Your challenge:</p>
+
+        <ul>
+            <li>Create a heading and change its color.</li>
+            <li>Change your website background color.</li>
+            <li>Make a button with rounded corners.</li>
+            <li>Create a card with padding and a border.</li>
+            <li>Use Flexbox to center two buttons.</li>
+        </ul>
+
+        <div class="note">
+            Experiment with different colors, sizes,
+            and layouts. The best way to learn CSS
+            is to practice!
+        </div>
+    </div>
+
+    <a href="../" class="back-button">Back to Home</a>
+
+</div>
+
+<footer>
+    How to Code | Learn. Build. Create.
+</footer>
+
+</body>
+</html>
