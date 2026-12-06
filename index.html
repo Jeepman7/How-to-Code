@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Code</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #0b0b0e;
+            color: #f5f5f5;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px 0 60px;
+        }
+
+        .top-image {
+            display: block;
+            width: 500px;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto 45px;
+        }
+
+        .content {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        p {
+            color: #a1a1aa;
+            font-size: 17px;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .my-button {
+            display: inline-block;
+            min-width: 120px;
+            padding: 14px 28px;
+            background-color: #18181f;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border: 1px solid #33333d;
+            border-radius: 8px;
+            transition: 0.25s ease;
+        }
+
+        .my-button:hover {
+            background-color: #2563eb;
+            border-color: #2563eb;
+            transform: translateY(-3px);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 100px;
+            color: #666670;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .top-image {
+                margin-bottom: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <img src="icons.png" class="top-image" alt="HTML, CSS and JavaScript">
+
+        <div class="content">
+
+            <h1>Learn How to Code</h1>
+
+            <p>
+                There are many ways to code, and every language
+                has something different to offer. Choose a language
+                below to get started.
+            </p>
+
+            <div class="buttons">
+                <a href="" class="my-button">HTML</a>
+                <a href="" class="my-button">CSS</a>
+                <a href="" class="my-button">JavaScript</a>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Learn. Build. Create.
+        </div>
+
+    </div>
+
+</body>
+</html>
