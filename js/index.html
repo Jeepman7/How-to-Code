@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn JavaScript | How to Code</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #0b0b0e;
+            color: #f5f5f5;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 8%;
+            border-bottom: 1px solid #25252d;
+        }
+
+        header a {
+            color: #60a5fa;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 45px 25px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-top: 15px;
+            color: #60a5fa;
+        }
+
+        p {
+            color: #b5b5c0;
+        }
+
+        .intro {
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .lesson {
+            background: #15151c;
+            border: 1px solid #292934;
+            border-radius: 10px;
+            padding: 22px;
+            margin: 25px 0;
+        }
+
+        pre {
+            background: #08080b;
+            border: 1px solid #292934;
+            border-radius: 8px;
+            padding: 18px;
+            overflow-x: auto;
+            color: #93c5fd;
+            font-size: 14px;
+        }
+
+        code {
+            font-family: Consolas, monospace;
+        }
+
+        .note {
+            background: #111c30;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            margin: 20px 0;
+            color: #cbd5e1;
+        }
+
+        .example {
+            background: #08080b;
+            border: 1px solid #292934;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+
+        .example button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .example button:hover {
+            background: #1d4ed8;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 12px 22px;
+            background: #2563eb;
+            color: white;
+            border-radius: 7px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .back-button:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #666;
+            border-top: 1px solid #25252d;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 34px;
+            }
+
+            .container {
+                padding: 30px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="../">How to Code</a>
+</header>
+
+<div class="container">
+
+    <h1>Learn JavaScript</h1>
+
+    <p class="intro">
+        Welcome to JavaScript! Learn how to make websites
+        interactive, respond to user actions, work with data,
+        and create dynamic features.
+    </p>
+
+    <div class="lesson">
+        <h2>1. What is JavaScript?</h2>
+
+        <p>
+            JavaScript is a programming language used to make
+            websites interactive.
+        </p>
+
+        <p>
+            HTML creates the structure, CSS controls the design,
+            and JavaScript adds functionality.
+        </p>
+
+        <div class="note">
+            JavaScript can respond to clicks, update text,
+            validate forms, create animations, and much more.
+        </div>
+    </div>
+
+    <div class="lesson">
+        <h2>2. Your First JavaScript Code</h2>
+
+        <p>
+            You can use console.log() to display information
+            in the browser's developer console.
+        </p>
+
+        <pre><code>console.log("Hello, World!");
+
+console.log("Welcome to JavaScript!");</code></pre>
+
+        <p>
+            This is one of the easiest ways to test
+            your JavaScript code.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>3. Variables</h2>
+
+        <p>
+            Variables store information that your program
+            can use later.
+        </p>
+
+        <pre><code>let username = "Alex";
+let age = 16;
+
+const website = "How to Code";
+
+console.log(username);
+console.log(age);
+console.log(website);</code></pre>
+
+        <p>
+            Use let when a value may change and const
+            when you don't plan to reassign it.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>4. Data Types</h2>
+
+        <p>
+            JavaScript supports different types of data.
+        </p>
+
+        <pre><code>// String
+let name = "Alex";
+
+// Number
+let score = 100;
+
+// Boolean
+let isLearning = true;
+
+// Array
+let languages = ["HTML", "CSS", "JavaScript"];
+
+// Object
+let student = {
+    name: "Alex",
+    age: 16
+};</code></pre>
+    </div>
+
+    <div class="lesson">
+        <h2>5. If Statements</h2>
+
+        <p>
+            If statements allow your code to make decisions.
+        </p>
+
+        <pre><code>let age = 18;
+
+if (age >= 18) {
+    console.log("You are an adult.");
+} else {
+    console.log("You are under 18.");
+}</code></pre>
+
+        <p>
+            JavaScript checks the condition and runs
+            the matching block of code.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>6. Functions</h2>
+
+        <p>
+            Functions are reusable blocks of code
+            that perform a specific task.
+        </p>
+
+        <pre><code>function greet() {
+    console.log("Hello!");
+}
+
+greet();</code></pre>
+
+        <p>
+            You can also give functions information
+            using parameters.
+        </p>
+
+        <pre><code>function greetUser(name) {
+    console.log("Hello, " + name);
+}
+
+greetUser("Alex");</code></pre>
+    </div>
+
+    <div class="lesson">
+        <h2>7. Events</h2>
+
+        <p>
+            Events allow JavaScript to respond
+            when someone interacts with your website.
+        </p>
+
+        <pre><code>&lt;button id="myButton"&gt;Click Me&lt;/button&gt;
+
+&lt;script&gt;
+    document.getElementById("myButton")
+        .addEventListener("click", function() {
+            alert("You clicked the button!");
+        });
+&lt;/script&gt;</code></pre>
+
+        <div class="example">
+            <h3>Try It Yourself</h3>
+            <button onclick="alert('You clicked the button!')">
+                Click Me
+            </button>
+        </div>
+    </div>
+
+    <div class="lesson">
+        <h2>8. Changing HTML With JavaScript</h2>
+
+        <p>
+            JavaScript can change the content
+            of elements on your webpage.
+        </p>
+
+        <pre><code>&lt;p id="message"&gt;Original text&lt;/p&gt;
+
+&lt;script&gt;
+    document.getElementById("message").textContent =
+        "The text has changed!";
+&lt;/script&gt;</code></pre>
+    </div>
+
+    <div class="lesson">
+        <h2>9. Arrays and Loops</h2>
+
+        <p>
+            Arrays store multiple values.
+            Loops let you repeat instructions.
+        </p>
+
+        <pre><code>let languages = [
+    "HTML",
+    "CSS",
+    "JavaScript"
+];
+
+for (let i = 0; i < languages.length; i++) {
+    console.log(languages[i]);
+}</code></pre>
+
+        <p>
+            This loop displays each language
+            in the console.
+        </p>
+    </div>
+
+    <div class="lesson">
+        <h2>10. Your First JavaScript Challenge</h2>
+
+        <p>
+            Now it's time to practice!
+        </p>
+
+        <p>Your challenge:</p>
+
+        <ul>
+            <li>Create a variable containing your name.</li>
+            <li>Display a message using console.log().</li>
+            <li>Create a function that displays a greeting.</li>
+            <li>Make a button that displays an alert.</li>
+            <li>Change the text of an HTML paragraph.</li>
+        </ul>
+
+        <div class="note">
+            Keep practicing and experimenting.
+            JavaScript becomes easier as you build
+            more projects and solve problems.
+        </div>
+    </div>
+
+    <a href="../" class="back-button">Back to Home</a>
+
+</div>
+
+<footer>
+    How to Code | Learn. Build. Create.
+</footer>
+
+</body>
+</html>
